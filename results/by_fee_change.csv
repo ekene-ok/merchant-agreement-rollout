@@ -1,0 +1,8 @@
+tier,fee_change_pts,merchants,share_signed
+Enterprise,-1.0,222,0.856
+Enterprise,-0.5,2,0.5
+Mid-market,-1.0,34,0.824
+Mid-market,-0.5,716,0.892
+Mid-market,0.5,1,1.0
+Small,-0.5,195,0.928
+Small,0.5,1230,0.825
