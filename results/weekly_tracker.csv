@@ -1,0 +1,441 @@
+week,rep,wave,open_merchants,worked,not_worked,share_worked,top_reason_not_worked
+2,R01,B,16,3.0,13.0,0.188,Fee goes up
+2,R02,B,20,6.0,14.0,0.3,Fee goes up
+2,R03,B,17,5.0,12.0,0.294,Fee goes up
+2,R04,A,15,6.0,9.0,0.4,No response
+2,R05,B,24,4.0,20.0,0.167,No response
+2,R06,B,19,6.0,13.0,0.316,Fee goes up
+2,R07,B,20,6.0,14.0,0.3,Fee goes up
+2,R08,A,32,18.0,14.0,0.563,Fee goes up
+2,R09,B,20,8.0,12.0,0.4,Fee goes up
+2,R10,B,20,7.0,13.0,0.35,Dispute terms
+2,R11,B,19,3.0,16.0,0.158,No response
+2,R12,A,19,7.0,12.0,0.368,Fee goes up
+2,R13,A,19,5.0,14.0,0.263,Fee goes up
+2,R14,A,17,8.0,9.0,0.471,Fee goes up
+2,R15,A,23,10.0,13.0,0.435,Fee goes up
+2,R16,A,21,11.0,10.0,0.524,Fee goes up
+2,R17,A,16,7.0,9.0,0.438,Cost of funding promotions
+2,R18,A,21,12.0,9.0,0.571,No response
+2,R19,A,14,10.0,4.0,0.714,Fee goes up
+2,R20,A,19,8.0,11.0,0.421,Cost of funding promotions
+2,R21,A,18,8.0,10.0,0.444,Fee goes up
+2,R22,B,16,7.0,9.0,0.438,Fee goes up
+2,R23,B,19,1.0,18.0,0.053,Fee goes up
+2,R24,A,19,8.0,11.0,0.421,No response
+2,R25,B,24,11.0,13.0,0.458,No response
+2,R26,B,11,3.0,8.0,0.273,Fee goes up
+2,R27,B,18,5.0,13.0,0.278,No response
+2,R28,B,19,2.0,17.0,0.105,Fee goes up
+2,R29,B,16,7.0,9.0,0.438,Dispute terms
+2,R30,A,20,12.0,8.0,0.6,Fee goes up
+2,R31,A,14,7.0,7.0,0.5,Fee goes up
+2,R32,B,14,3.0,11.0,0.214,Cost of funding promotions
+2,R33,A,21,12.0,9.0,0.571,No response
+2,R34,A,15,6.0,9.0,0.4,Dispute terms
+2,R35,B,28,4.0,24.0,0.143,Fee goes up
+2,R36,A,19,6.0,13.0,0.316,No response
+2,R37,A,19,10.0,9.0,0.526,Dispute terms
+2,R38,A,21,7.0,14.0,0.333,No response
+2,R39,B,16,4.0,12.0,0.25,Cost of funding promotions
+2,R40,B,20,7.0,13.0,0.35,Fee goes up
+3,R01,B,43,15.0,28.0,0.349,Fee goes up
+3,R02,B,38,11.0,27.0,0.289,Fee goes up
+3,R03,B,45,13.0,32.0,0.289,Cost of funding promotions
+3,R04,A,30,19.0,11.0,0.633,No response
+3,R05,B,46,15.0,31.0,0.326,Fee goes up
+3,R06,B,44,12.0,32.0,0.273,Fee goes up
+3,R07,B,51,14.0,37.0,0.275,No response
+3,R08,A,55,33.0,22.0,0.6,Fee goes up
+3,R09,B,38,15.0,23.0,0.395,No response
+3,R10,B,40,14.0,26.0,0.35,Fee goes up
+3,R11,B,42,8.0,34.0,0.19,No response
+3,R12,A,43,26.0,17.0,0.605,No response
+3,R13,A,41,30.0,11.0,0.732,Fee goes up
+3,R14,A,40,20.0,20.0,0.5,Cost of funding promotions
+3,R15,A,37,18.0,19.0,0.486,Fee goes up
+3,R16,A,48,28.0,20.0,0.583,No response
+3,R17,A,36,19.0,17.0,0.528,Fee goes up
+3,R18,A,39,15.0,24.0,0.385,No response
+3,R19,A,39,18.0,21.0,0.462,Fee goes up
+3,R20,A,48,20.0,28.0,0.417,No response
+3,R21,A,35,12.0,23.0,0.343,Fee goes up
+3,R22,B,39,5.0,34.0,0.128,Fee goes up
+3,R23,B,42,11.0,31.0,0.262,Fee goes up
+3,R24,A,32,14.0,18.0,0.438,Fee goes up
+3,R25,B,39,13.0,26.0,0.333,Fee goes up
+3,R26,B,33,6.0,27.0,0.182,Fee goes up
+3,R27,B,38,9.0,29.0,0.237,Fee goes up
+3,R28,B,43,15.0,28.0,0.349,Fee goes up
+3,R29,B,42,15.0,27.0,0.357,Fee goes up
+3,R30,A,39,19.0,20.0,0.487,Fee goes up
+3,R31,A,33,19.0,14.0,0.576,Fee goes up
+3,R32,B,37,13.0,24.0,0.351,Dispute terms
+3,R33,A,43,22.0,21.0,0.512,No response
+3,R34,A,26,14.0,12.0,0.538,Fee goes up
+3,R35,B,42,8.0,34.0,0.19,No response
+3,R36,A,44,24.0,20.0,0.545,Fee goes up
+3,R37,A,35,17.0,18.0,0.486,Fee goes up
+3,R38,A,41,17.0,24.0,0.415,No response
+3,R39,B,34,10.0,24.0,0.294,Fee goes up
+3,R40,B,43,12.0,31.0,0.279,Fee goes up
+4,R01,B,57,15.0,42.0,0.263,Fee goes up
+4,R02,B,58,16.0,42.0,0.276,Fee goes up
+4,R03,B,64,19.0,45.0,0.297,Fee goes up
+4,R04,A,60,27.0,33.0,0.45,No response
+4,R05,B,59,12.0,47.0,0.203,Fee goes up
+4,R06,B,61,18.0,43.0,0.295,Fee goes up
+4,R07,B,70,25.0,45.0,0.357,No response
+4,R08,A,67,33.0,34.0,0.493,Fee goes up
+4,R09,B,58,19.0,39.0,0.328,Fee goes up
+4,R10,B,65,16.0,49.0,0.246,Fee goes up
+4,R11,B,69,19.0,50.0,0.275,No response
+4,R12,A,68,31.0,37.0,0.456,Fee goes up
+4,R13,A,61,27.0,34.0,0.443,Fee goes up
+4,R14,A,59,29.0,30.0,0.492,Fee goes up
+4,R15,A,57,30.0,27.0,0.526,Fee goes up
+4,R16,A,74,45.0,29.0,0.608,No response
+4,R17,A,57,27.0,30.0,0.474,Fee goes up
+4,R18,A,55,27.0,28.0,0.491,No response
+4,R19,A,56,30.0,26.0,0.536,Fee goes up
+4,R20,A,70,34.0,36.0,0.486,Fee goes up
+4,R21,A,54,27.0,27.0,0.5,Fee goes up
+4,R22,B,54,12.0,42.0,0.222,Fee goes up
+4,R23,B,63,21.0,42.0,0.333,Fee goes up
+4,R24,A,58,24.0,34.0,0.414,Fee goes up
+4,R25,B,54,21.0,33.0,0.389,Fee goes up
+4,R26,B,51,14.0,37.0,0.275,No response
+4,R27,B,53,14.0,39.0,0.264,Fee goes up
+4,R28,B,66,23.0,43.0,0.348,Fee goes up
+4,R29,B,60,24.0,36.0,0.4,Fee goes up
+4,R30,A,62,32.0,30.0,0.516,Fee goes up
+4,R31,A,52,21.0,31.0,0.404,Fee goes up
+4,R32,B,52,16.0,36.0,0.308,Fee goes up
+4,R33,A,55,23.0,32.0,0.418,No response
+4,R34,A,41,23.0,18.0,0.561,Fee goes up
+4,R35,B,61,13.0,48.0,0.213,Fee goes up
+4,R36,A,67,28.0,39.0,0.418,Fee goes up
+4,R37,A,56,28.0,28.0,0.5,Fee goes up
+4,R38,A,69,34.0,35.0,0.493,Fee goes up
+4,R39,B,56,17.0,39.0,0.304,Fee goes up
+4,R40,B,71,17.0,54.0,0.239,Fee goes up
+5,R01,B,57,22.0,35.0,0.386,Fee goes up
+5,R02,B,58,19.0,39.0,0.328,Fee goes up
+5,R03,B,64,34.0,30.0,0.531,Cost of funding promotions
+5,R04,A,58,26.0,32.0,0.448,No response
+5,R05,B,59,21.0,38.0,0.356,Fee goes up
+5,R06,B,61,33.0,28.0,0.541,Fee goes up
+5,R07,B,70,35.0,35.0,0.5,No response
+5,R08,A,64,26.0,38.0,0.406,Fee goes up
+5,R09,B,56,33.0,23.0,0.589,Fee goes up
+5,R10,B,65,26.0,39.0,0.4,Fee goes up
+5,R11,B,69,26.0,43.0,0.377,Fee goes up
+5,R12,A,68,29.0,39.0,0.426,No response
+5,R13,A,59,27.0,32.0,0.458,Fee goes up
+5,R14,A,58,27.0,31.0,0.466,Dispute terms
+5,R15,A,55,27.0,28.0,0.491,Fee goes up
+5,R16,A,69,25.0,44.0,0.362,No response
+5,R17,A,56,22.0,34.0,0.393,No response
+5,R18,A,52,22.0,30.0,0.423,Fee goes up
+5,R19,A,55,20.0,35.0,0.364,Fee goes up
+5,R20,A,69,29.0,40.0,0.42,Fee goes up
+5,R21,A,53,30.0,23.0,0.566,Dispute terms
+5,R22,B,54,23.0,31.0,0.426,Fee goes up
+5,R23,B,63,28.0,35.0,0.444,No response
+5,R24,A,56,26.0,30.0,0.464,No response
+5,R25,B,53,27.0,26.0,0.509,Fee goes up
+5,R26,B,51,22.0,29.0,0.431,Fee goes up
+5,R27,B,53,20.0,33.0,0.377,Fee goes up
+5,R28,B,66,34.0,32.0,0.515,Fee goes up
+5,R29,B,60,30.0,30.0,0.5,Fee goes up
+5,R30,A,59,27.0,32.0,0.458,Fee goes up
+5,R31,A,50,17.0,33.0,0.34,Fee goes up
+5,R32,B,52,24.0,28.0,0.462,Dispute terms
+5,R33,A,52,20.0,32.0,0.385,Fee goes up
+5,R34,A,39,12.0,27.0,0.308,Fee goes up
+5,R35,B,61,30.0,31.0,0.492,Fee goes up
+5,R36,A,65,24.0,41.0,0.369,No response
+5,R37,A,54,18.0,36.0,0.333,Fee goes up
+5,R38,A,68,31.0,37.0,0.456,Dispute terms
+5,R39,B,56,32.0,24.0,0.571,Fee goes up
+5,R40,B,71,28.0,43.0,0.394,Fee goes up
+6,R01,B,54,22.0,32.0,0.407,Fee goes up
+6,R02,B,56,22.0,34.0,0.393,Fee goes up
+6,R03,B,63,29.0,34.0,0.46,Cost of funding promotions
+6,R04,A,53,21.0,32.0,0.396,No response
+6,R05,B,58,22.0,36.0,0.379,Fee goes up
+6,R06,B,58,18.0,40.0,0.31,Fee goes up
+6,R07,B,66,30.0,36.0,0.455,Cost of funding promotions
+6,R08,A,54,25.0,29.0,0.463,Fee goes up
+6,R09,B,52,28.0,24.0,0.538,Fee goes up
+6,R10,B,62,28.0,34.0,0.452,Fee goes up
+6,R11,B,67,31.0,36.0,0.463,Fee goes up
+6,R12,A,66,31.0,35.0,0.47,No response
+6,R13,A,52,26.0,26.0,0.5,Fee goes up
+6,R14,A,52,21.0,31.0,0.404,Fee goes up
+6,R15,A,51,23.0,28.0,0.451,No response
+6,R16,A,65,25.0,40.0,0.385,Fee goes up
+6,R17,A,51,24.0,27.0,0.471,No response
+6,R18,A,46,23.0,23.0,0.5,Cost of funding promotions
+6,R19,A,50,25.0,25.0,0.5,Dispute terms
+6,R20,A,64,32.0,32.0,0.5,No response
+6,R21,A,48,22.0,26.0,0.458,Dispute terms
+6,R22,B,54,23.0,31.0,0.426,Fee goes up
+6,R23,B,60,26.0,34.0,0.433,Fee goes up
+6,R24,A,51,22.0,29.0,0.431,Fee goes up
+6,R25,B,52,20.0,32.0,0.385,Fee goes up
+6,R26,B,50,27.0,23.0,0.54,Fee goes up
+6,R27,B,51,19.0,32.0,0.373,No response
+6,R28,B,64,23.0,41.0,0.359,Fee goes up
+6,R29,B,54,28.0,26.0,0.519,Fee goes up
+6,R30,A,53,22.0,31.0,0.415,Fee goes up
+6,R31,A,43,19.0,24.0,0.442,Fee goes up
+6,R32,B,52,21.0,31.0,0.404,Fee goes up
+6,R33,A,47,24.0,23.0,0.511,Fee goes up
+6,R34,A,37,11.0,26.0,0.297,Fee goes up
+6,R35,B,60,33.0,27.0,0.55,Fee goes up
+6,R36,A,61,27.0,34.0,0.443,Fee goes up
+6,R37,A,52,24.0,28.0,0.462,No response
+6,R38,A,63,30.0,33.0,0.476,Fee goes up
+6,R39,B,54,20.0,34.0,0.37,Fee goes up
+6,R40,B,70,37.0,33.0,0.529,Fee goes up
+7,R01,B,50,21.0,29.0,0.42,Fee goes up
+7,R02,B,49,27.0,22.0,0.551,Fee goes up
+7,R03,B,59,22.0,37.0,0.373,Cost of funding promotions
+7,R04,A,48,22.0,26.0,0.458,No response
+7,R05,B,57,22.0,35.0,0.386,No response
+7,R06,B,54,22.0,32.0,0.407,Fee goes up
+7,R07,B,56,24.0,32.0,0.429,Fee goes up
+7,R08,A,43,22.0,21.0,0.512,Fee goes up
+7,R09,B,44,15.0,29.0,0.341,Fee goes up
+7,R10,B,55,23.0,32.0,0.418,Fee goes up
+7,R11,B,63,26.0,37.0,0.413,No response
+7,R12,A,50,24.0,26.0,0.48,No response
+7,R13,A,43,18.0,25.0,0.419,Fee goes up
+7,R14,A,43,17.0,26.0,0.395,Fee goes up
+7,R15,A,41,15.0,26.0,0.366,Fee goes up
+7,R16,A,57,21.0,36.0,0.368,No response
+7,R17,A,46,18.0,28.0,0.391,Fee goes up
+7,R18,A,40,20.0,20.0,0.5,Fee goes up
+7,R19,A,41,17.0,24.0,0.415,Fee goes up
+7,R20,A,53,25.0,28.0,0.472,Fee goes up
+7,R21,A,38,17.0,21.0,0.447,Fee goes up
+7,R22,B,49,22.0,27.0,0.449,Fee goes up
+7,R23,B,53,23.0,30.0,0.434,No response
+7,R24,A,45,19.0,26.0,0.422,Fee goes up
+7,R25,B,42,19.0,23.0,0.452,Fee goes up
+7,R26,B,45,19.0,26.0,0.422,Fee goes up
+7,R27,B,50,25.0,25.0,0.5,Fee goes up
+7,R28,B,59,22.0,37.0,0.373,Fee goes up
+7,R29,B,46,23.0,23.0,0.5,Fee goes up
+7,R30,A,45,17.0,28.0,0.378,Fee goes up
+7,R31,A,39,20.0,19.0,0.513,Fee goes up
+7,R32,B,46,23.0,23.0,0.5,Dispute terms
+7,R33,A,35,14.0,21.0,0.4,No response
+7,R34,A,33,16.0,17.0,0.485,Fee goes up
+7,R35,B,52,27.0,25.0,0.519,No response
+7,R36,A,57,22.0,35.0,0.386,Fee goes up
+7,R37,A,46,18.0,28.0,0.391,Fee goes up
+7,R38,A,57,22.0,35.0,0.386,No response
+7,R39,B,52,24.0,28.0,0.462,Fee goes up
+7,R40,B,61,28.0,33.0,0.459,Fee goes up
+8,R01,B,41,20.0,21.0,0.488,Fee goes up
+8,R02,B,44,17.0,27.0,0.386,No response
+8,R03,B,45,22.0,23.0,0.489,Cost of funding promotions
+8,R04,A,39,15.0,24.0,0.385,Fee goes up
+8,R05,B,49,19.0,30.0,0.388,No response
+8,R06,B,48,18.0,30.0,0.375,Fee goes up
+8,R07,B,45,22.0,23.0,0.489,No response
+8,R08,A,32,13.0,19.0,0.406,Fee goes up
+8,R09,B,38,17.0,21.0,0.447,Fee goes up
+8,R10,B,50,27.0,23.0,0.54,Fee goes up
+8,R11,B,55,22.0,33.0,0.4,Fee goes up
+8,R12,A,38,18.0,20.0,0.474,No response
+8,R13,A,36,18.0,18.0,0.5,No response
+8,R14,A,39,20.0,19.0,0.513,No response
+8,R15,A,33,16.0,17.0,0.485,Fee goes up
+8,R16,A,46,24.0,22.0,0.522,Fee goes up
+8,R17,A,38,15.0,23.0,0.395,No response
+8,R18,A,31,10.0,21.0,0.323,No response
+8,R19,A,32,15.0,17.0,0.469,Fee goes up
+8,R20,A,45,15.0,30.0,0.333,Fee goes up
+8,R21,A,30,14.0,16.0,0.467,Dispute terms
+8,R22,B,42,16.0,26.0,0.381,Fee goes up
+8,R23,B,46,15.0,31.0,0.326,Fee goes up
+8,R24,A,40,15.0,25.0,0.375,No response
+8,R25,B,35,14.0,21.0,0.4,No response
+8,R26,B,42,24.0,18.0,0.571,Fee goes up
+8,R27,B,39,12.0,27.0,0.308,Fee goes up
+8,R28,B,50,22.0,28.0,0.44,No response
+8,R29,B,35,21.0,14.0,0.6,Cost of funding promotions
+8,R30,A,40,18.0,22.0,0.45,Fee goes up
+8,R31,A,28,13.0,15.0,0.464,Fee goes up
+8,R32,B,37,13.0,24.0,0.351,Dispute terms
+8,R33,A,32,16.0,16.0,0.5,No response
+8,R34,A,28,11.0,17.0,0.393,Dispute terms
+8,R35,B,39,19.0,20.0,0.487,Fee goes up
+8,R36,A,47,18.0,29.0,0.383,Fee goes up
+8,R37,A,37,15.0,22.0,0.405,Fee goes up
+8,R38,A,43,14.0,29.0,0.326,Fee goes up
+8,R39,B,42,21.0,21.0,0.5,Fee goes up
+8,R40,B,51,26.0,25.0,0.51,Fee goes up
+9,R01,B,31,14.0,17.0,0.452,Fee goes up
+9,R02,B,35,14.0,21.0,0.4,No response
+9,R03,B,32,15.0,17.0,0.469,Cost of funding promotions
+9,R04,A,32,15.0,17.0,0.469,No response
+9,R05,B,42,20.0,22.0,0.476,No response
+9,R06,B,39,11.0,28.0,0.282,Fee goes up
+9,R07,B,36,21.0,15.0,0.583,No response
+9,R08,A,24,9.0,15.0,0.375,Fee goes up
+9,R09,B,28,10.0,18.0,0.357,Fee goes up
+9,R10,B,34,15.0,19.0,0.441,Fee goes up
+9,R11,B,46,17.0,29.0,0.37,Fee goes up
+9,R12,A,27,8.0,19.0,0.296,No response
+9,R13,A,23,8.0,15.0,0.348,Fee goes up
+9,R14,A,29,11.0,18.0,0.379,Dispute terms
+9,R15,A,22,8.0,14.0,0.364,No response
+9,R16,A,27,13.0,14.0,0.481,Fee goes up
+9,R17,A,28,10.0,18.0,0.357,No response
+9,R18,A,25,10.0,15.0,0.4,No response
+9,R19,A,23,16.0,7.0,0.696,Fee goes up
+9,R20,A,35,18.0,17.0,0.514,Fee goes up
+9,R21,A,24,8.0,16.0,0.333,Dispute terms
+9,R22,B,34,16.0,18.0,0.471,Fee goes up
+9,R23,B,43,19.0,24.0,0.442,No response
+9,R24,A,34,13.0,21.0,0.382,No response
+9,R25,B,25,6.0,19.0,0.24,Fee goes up
+9,R26,B,29,11.0,18.0,0.379,No response
+9,R27,B,34,13.0,21.0,0.382,No response
+9,R28,B,39,14.0,25.0,0.359,No response
+9,R29,B,23,13.0,10.0,0.565,No response
+9,R30,A,26,11.0,15.0,0.423,Fee goes up
+9,R31,A,25,13.0,12.0,0.52,Fee goes up
+9,R32,B,29,12.0,17.0,0.414,Dispute terms
+9,R33,A,23,8.0,15.0,0.348,No response
+9,R34,A,23,8.0,15.0,0.348,Fee goes up
+9,R35,B,32,9.0,23.0,0.281,No response
+9,R36,A,38,14.0,24.0,0.368,Fee goes up
+9,R37,A,28,10.0,18.0,0.357,No response
+9,R38,A,38,19.0,19.0,0.5,No response
+9,R39,B,28,13.0,15.0,0.464,Fee goes up
+9,R40,B,40,15.0,25.0,0.375,Fee goes up
+10,R01,B,28,10.0,18.0,0.357,Fee goes up
+10,R02,B,28,12.0,16.0,0.429,Fee goes up
+10,R03,B,23,11.0,12.0,0.478,Cost of funding promotions
+10,R04,A,20,8.0,12.0,0.4,No response
+10,R05,B,27,12.0,15.0,0.444,No response
+10,R06,B,33,11.0,22.0,0.333,No response
+10,R07,B,25,10.0,15.0,0.4,No response
+10,R08,A,17,8.0,9.0,0.471,Fee goes up
+10,R09,B,22,9.0,13.0,0.409,No response
+10,R10,B,27,11.0,16.0,0.407,Fee goes up
+10,R11,B,36,15.0,21.0,0.417,No response
+10,R12,A,22,10.0,12.0,0.455,Fee goes up
+10,R13,A,17,6.0,11.0,0.353,Fee goes up
+10,R14,A,20,9.0,11.0,0.45,Dispute terms
+10,R15,A,19,7.0,12.0,0.368,No response
+10,R16,A,21,5.0,16.0,0.238,Fee goes up
+10,R17,A,22,8.0,14.0,0.364,No response
+10,R18,A,19,12.0,7.0,0.632,Fee goes up
+10,R19,A,14,8.0,6.0,0.571,Fee goes up
+10,R20,A,24,11.0,13.0,0.458,Fee goes up
+10,R21,A,19,8.0,11.0,0.421,Dispute terms
+10,R22,B,25,12.0,13.0,0.48,Fee goes up
+10,R23,B,35,6.0,29.0,0.171,Fee goes up
+10,R24,A,25,6.0,19.0,0.24,No response
+10,R25,B,21,12.0,9.0,0.571,Fee goes up
+10,R26,B,21,8.0,13.0,0.381,Cost of funding promotions
+10,R27,B,29,9.0,20.0,0.31,Fee goes up
+10,R28,B,31,15.0,16.0,0.484,No response
+10,R29,B,16,6.0,10.0,0.375,No response
+10,R30,A,18,8.0,10.0,0.444,Fee goes up
+10,R31,A,18,9.0,9.0,0.5,Fee goes up
+10,R32,B,24,11.0,13.0,0.458,No response
+10,R33,A,18,8.0,10.0,0.444,No response
+10,R34,A,16,6.0,10.0,0.375,Fee goes up
+10,R35,B,26,15.0,11.0,0.577,Fee goes up
+10,R36,A,33,13.0,20.0,0.394,No response
+10,R37,A,21,8.0,13.0,0.381,Dispute terms
+10,R38,A,26,12.0,14.0,0.462,No response
+10,R39,B,20,8.0,12.0,0.4,No response
+10,R40,B,32,12.0,20.0,0.375,Fee goes up
+11,R01,B,22,12.0,10.0,0.545,Cost of funding promotions
+11,R02,B,23,8.0,15.0,0.348,No response
+11,R03,B,17,6.0,11.0,0.353,Cost of funding promotions
+11,R04,A,14,4.0,10.0,0.286,No response
+11,R05,B,22,10.0,12.0,0.455,Fee goes up
+11,R06,B,25,11.0,14.0,0.44,Fee goes up
+11,R07,B,17,7.0,10.0,0.412,No response
+11,R08,A,12,5.0,7.0,0.417,Fee goes up
+11,R09,B,17,7.0,10.0,0.412,Fee goes up
+11,R10,B,20,10.0,10.0,0.5,Dispute terms
+11,R11,B,31,16.0,15.0,0.516,No response
+11,R12,A,16,4.0,12.0,0.25,No response
+11,R13,A,14,8.0,6.0,0.571,Fee goes up
+11,R14,A,14,5.0,9.0,0.357,No response
+11,R15,A,14,6.0,8.0,0.429,No response
+11,R16,A,18,11.0,7.0,0.611,Cost of funding promotions
+11,R17,A,16,7.0,9.0,0.438,Fee goes up
+11,R18,A,12,6.0,6.0,0.5,No response
+11,R19,A,9,2.0,7.0,0.222,Fee goes up
+11,R20,A,15,3.0,12.0,0.2,Fee goes up
+11,R21,A,15,1.0,14.0,0.067,Dispute terms
+11,R22,B,18,11.0,7.0,0.611,Dispute terms
+11,R23,B,29,14.0,15.0,0.483,No response
+11,R24,A,22,7.0,15.0,0.318,No response
+11,R25,B,13,4.0,9.0,0.308,Fee goes up
+11,R26,B,15,5.0,10.0,0.333,Fee goes up
+11,R27,B,25,8.0,17.0,0.32,No response
+11,R28,B,22,9.0,13.0,0.409,No response
+11,R29,B,11,4.0,7.0,0.364,No response
+11,R30,A,15,5.0,10.0,0.333,Fee goes up
+11,R31,A,12,6.0,6.0,0.5,Fee goes up
+11,R32,B,18,7.0,11.0,0.389,Dispute terms
+11,R33,A,13,4.0,9.0,0.308,No response
+11,R34,A,13,5.0,8.0,0.385,Fee goes up
+11,R35,B,18,9.0,9.0,0.5,No response
+11,R36,A,22,6.0,16.0,0.273,Fee goes up
+11,R37,A,16,3.0,13.0,0.188,Dispute terms
+11,R38,A,18,13.0,5.0,0.722,No response
+11,R39,B,15,6.0,9.0,0.4,No response
+11,R40,B,23,9.0,14.0,0.391,Fee goes up
+12,R01,B,11,3.0,8.0,0.273,Cost of funding promotions
+12,R02,B,19,7.0,12.0,0.368,No response
+12,R03,B,11,5.0,6.0,0.455,Fee goes up
+12,R04,A,10,7.0,3.0,0.7,No response
+12,R05,B,14,4.0,10.0,0.286,Fee goes up
+12,R06,B,18,6.0,12.0,0.333,No response
+12,R07,B,12,8.0,4.0,0.667,Fee goes up
+12,R08,A,8,1.0,7.0,0.125,Fee goes up
+12,R09,B,11,4.0,7.0,0.364,No response
+12,R10,B,14,1.0,13.0,0.071,Fee goes up
+12,R11,B,19,8.0,11.0,0.421,No response
+12,R12,A,13,6.0,7.0,0.462,No response
+12,R13,A,8,2.0,6.0,0.25,Fee goes up
+12,R14,A,9,2.0,7.0,0.222,No response
+12,R15,A,10,2.0,8.0,0.2,Fee goes up
+12,R16,A,12,6.0,6.0,0.5,Fee goes up
+12,R17,A,10,3.0,7.0,0.3,No response
+12,R18,A,8,3.0,5.0,0.375,No response
+12,R19,A,7,2.0,5.0,0.286,Fee goes up
+12,R20,A,12,5.0,7.0,0.417,Dispute terms
+12,R21,A,14,6.0,8.0,0.429,Dispute terms
+12,R22,B,11,2.0,9.0,0.182,Fee goes up
+12,R23,B,16,9.0,7.0,0.563,No response
+12,R24,A,18,7.0,11.0,0.389,No response
+12,R25,B,12,4.0,8.0,0.333,No response
+12,R26,B,11,4.0,7.0,0.364,No response
+12,R27,B,19,8.0,11.0,0.421,No response
+12,R28,B,16,9.0,7.0,0.563,No response
+12,R29,B,8,6.0,2.0,0.75,Fee goes up
+12,R30,A,11,3.0,8.0,0.273,No response
+12,R31,A,9,3.0,6.0,0.333,Fee goes up
+12,R32,B,13,9.0,4.0,0.692,Dispute terms
+12,R33,A,10,5.0,5.0,0.5,No response
+12,R34,A,10,3.0,7.0,0.3,Fee goes up
+12,R35,B,10,5.0,5.0,0.5,Fee goes up
+12,R36,A,17,11.0,6.0,0.647,Fee goes up
+12,R37,A,15,4.0,11.0,0.267,Dispute terms
+12,R38,A,8,4.0,4.0,0.5,No response
+12,R39,B,12,6.0,6.0,0.5,No response
+12,R40,B,15,6.0,9.0,0.4,Fee goes up
