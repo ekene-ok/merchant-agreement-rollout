@@ -34,3 +34,11 @@ def test_proof_point_check_flags_stale_and_unsourced():
     p = check_proof_points.main()
     assert p.loc[p.source.str.strip() == "", "status"].str.startswith("no source").all()
     assert (p.status.str.startswith("stale")).sum() >= 1
+
+
+def test_training_trigger_flags_only_untrained_reps():
+    t = pd.read_csv(RES / "training_trigger_summary.csv", index_col=0)["value"]
+    assert t.trained_reps_flagged == 0
+    assert t.untrained_reps_flagged >= 10
+    w = pd.read_csv(RES / "weekly_tracker.csv")
+    assert (w.worked + w.not_worked == w.open_merchants).all()
