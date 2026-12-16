@@ -55,6 +55,17 @@ def main():
     b.credit(fig, SRC)
     b.save(fig, OUT / "03_small_merchants_by_fee_change.png")
 
+    # 4. The weekly early-warning rule picks out the reps who need training
+    t = pd.read_csv(RES / "training_trigger_summary.csv", index_col=0)["value"]
+    n = int(t.reps_per_wave)
+    fig, ax = b.chart(height=3.4, label_in=2.4)
+    b.titles(fig, f"A weekly check flagged {int(t.untrained_reps_flagged)} of {n} untrained reps and no trained reps",
+             f"Reps 10+ points behind the team two weeks running, weeks {int(t.first_flag_week)} to {int(t.last_flag_week)}")
+    b.hbar(ax, ["Not trained until week 5", "Trained in week 1"], [t.untrained_reps_flagged, t.trained_reps_flagged],
+           {0}, lambda v: f"{v:.0f} of {n}", HL, xmax=n)
+    b.credit(fig, SRC)
+    b.save(fig, OUT / "04_training_trigger.png")
+
 
 if __name__ == "__main__":
     main()
