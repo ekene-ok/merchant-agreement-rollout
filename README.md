@@ -9,6 +9,7 @@ Tallyway is a made-up pay-over-time company. It is moving its 2,400 existing mer
 - **Training made a real difference.** The 40 reps were split at random into two groups, trained four weeks apart. By week 6, the first group had 25% of merchants signed, against 13% for the second. The gap shrank once the second group was trained
 - **Most unsigned volume came from silence.** At week 12, merchants who never replied held 40% of the unsigned volume. Merchants worried about dispute terms held another 32%, though there were only 48 of them, because they are large
 - **Pricing changes speed.** Small merchants whose fee went down signed 93% of the time by week 12. Those whose fee went up signed 83% of the time
+- **A simple weekly check spots who needs training.** A tracker of which merchants each rep worked that week flagged 12 of the 20 reps not yet trained, starting in week 4, and none of the 20 trained reps. It also shows why merchants stall: silence grew from 29% of stalled merchants in week 2 to 39% by week 12
 - **Some sales claims were out of date.** Of 8 claims reps use with merchants, 3 were past their review date and 1 had no source. They come out of field material until someone checks them
 
 <picture>
@@ -25,11 +26,19 @@ Tallyway is a made-up pay-over-time company. It is moving its 2,400 existing mer
 
 **How to read it:** each bar is the yearly sales volume of merchants still not signed at week 12, grouped by their main concern.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="charts/04_training_trigger_dark.png">
+  <img alt="A weekly check flagged 12 of 20 untrained reps and no trained reps" src="charts/04_training_trigger.png">
+</picture>
+
+**How to read it:** a rep is flagged when the share of their merchants who have opened the agreement sits 10 or more points behind the team two weeks running. Every flag landed on a rep who had not been trained yet.
+
 ## What I'd do
 
 1. **Train every rep before agreements go out,** since waiting four weeks cost about 12 points of signed merchants at week 6
 2. **Treat silence as the top problem.** Set a 10-day follow-up rule, and bring in executive sponsors after two unanswered follow-ups
 3. **Give the largest merchants a Legal call early,** before their own lawyers slow things down
+4. **Review the worked list every Monday.** When a rep is flagged two weeks running, book training or coaching that week, and pick the topic from the top reason merchants are stalling
 
 ## Why it matters
 
@@ -63,6 +72,29 @@ The merchants still unsigned at week 12 sell about $775M a year through Tallyway
 2. `sql/` (DuckDB) works out adoption by week and wave, stalls by stage and concern, signing by fee change, and each rep's progress at week 8
 3. `src/run_analysis.py` measures the gap between waves at week 6, with a 2,000-sample bootstrap that resamples whole reps, since one rep's merchants move together
 4. `src/check_proof_points.py` flags any claim past its refresh period or without a source, on the rollout start date
+5. `sql/06_weekly_tracker.sql` builds the weekly worked list, and `src/training_trigger.py` applies the early-warning rule
+
+### Weekly worked list and training trigger
+
+Each Monday, every rep's open merchants (sent but not signed) fall into two groups: **worked** (moved at least one stage that week) and **not worked**, with the most common concern among the not-worked ones as the reason. That is `results/weekly_tracker.csv`, one row per rep per week:
+
+| Column | Meaning |
+|---|---|
+| open_merchants | merchants sent the agreement and not yet signed at the start of the week |
+| worked / not_worked | of those, how many moved a stage that week, and how many did not |
+| share_worked | worked as a share of open merchants |
+| top_reason_not_worked | the most common main concern among merchants that did not move |
+
+**Rep rule:** flag a rep when the share of their merchants who have at least opened the agreement is 10 or more points below the team median two weeks running. Two weeks, so one slow week doesn't trigger training. Opened is used instead of signed because it moves first: signing lags by weeks, so a rule on signed share flagged nobody until week 5.
+
+| Measure | Result |
+|---|---|
+| Reps not trained until week 5 flagged | 12 of 20 |
+| Reps trained in week 1 flagged | 0 of 20 |
+| Flagged reps by week | 6 in week 4, 11 in week 5, 4 in week 6, none after |
+| No response, share of stalled merchants | 29% in week 2, 39% in week 12 |
+
+Flags stop after week 6, about a week after the second wave's training, as their merchants caught up. In a live rollout the flag would book the training instead of waiting for a fixed date. The topic rule (`results/stalled_by_concern_by_week.csv`) says what to train on: by the end, silence is the largest reason merchants stall, so follow-up practice matters more than more pricing detail.
 
 ### Results
 
@@ -99,17 +131,18 @@ Proof-point review on 11 January 2027 (`results/proof_point_review.csv`): 4 clai
 ```bash
 pip install -r requirements.txt
 python src/run_analysis.py     # data, queries, training gap, proof-point review, headline numbers
+python src/training_trigger.py # weekly worked list and early-warning rule
 python src/make_charts.py      # charts; CHART_THEME=dark for dark versions
-pytest -q tests                # 4 tests
+pytest -q tests                # 5 tests
 ```
 
 ### Repo contents
 
 - `docs/` the enablement kit and proof-point register
-- `src/` data, analysis, proof-point check, charts
-- `sql/` adoption, stalls, concerns, fee changes, rep progress
+- `src/` data, analysis, proof-point check, training trigger, charts
+- `sql/` adoption, stalls, concerns, fee changes, rep progress, weekly worked list
 - `results/` every table the README quotes
-- `tests/` balance of the rep split, the training gap, adoption over time, the proof-point check
+- `tests/` balance of the rep split, the training gap, adoption over time, the proof-point check, the training trigger
 
 ### Limitations
 
