@@ -1,0 +1,10 @@
+,value
+untrained_reps_flagged,12.0
+trained_reps_flagged,0.0
+reps_per_wave,20.0
+first_flag_week,4.0
+last_flag_week,6.0
+flags_before_training,6.0
+flags_after_training,15.0
+no_response_share_stalled_week2,0.289
+no_response_share_stalled_week12,0.394
